@@ -6,8 +6,8 @@
   <title>Shubham Anilkumar Shah</title>
   
   <!-- SEO & Open Graph Meta Tags -->
-  <meta name="description" content="Resume and portfolio of Shubham Anilkumar Shah — hardware, systems and network infrastructure. Servers, remote management, Windows Server, Active Directory, VMware and self-hosted Linux.">
-  <meta name="keywords" content="Shubham Anilkumar Shah, Shubham Shah, Hardware Technician, Server Hardware, iDRAC, iLO, IPMI, Windows Server, Active Directory, VMware, Linux, Docker, Network Infrastructure, System Administration">
+  <meta name="description" content="Official portfolio and resume of Shubham Anilkumar Shah — IT Support Engineer in managed services with hands-on server, rack and infrastructure experience. Postgraduate-level training in network infrastructure and system administration.">
+  <meta name="keywords" content="Shubham Anilkumar Shah, Shubham Shah, IT Support Engineer, Managed Services, Autotask, NinjaOne, Microsoft 365, Systems Administration, Windows Server, Active Directory, VMware, Linux, Hardware, Networking">
   <meta name="author" content="Shubham Anilkumar Shah">
   <link rel="canonical" href="https://sshah.in">
 
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sshah.in/">
   <meta property="og:title" content="Shubham Anilkumar Shah — Resume & Portfolio">
-  <meta property="og:description" content="Hardware, systems and network infrastructure. Server and rack builds, remote management, Windows Server, Active Directory, VMware and self-hosted Linux.">
+  <meta property="og:description" content="IT Support Engineer in managed services. Hands-on experience with servers, rack systems, remote management, Microsoft 365 and Windows/Linux administration.">
   <meta property="og:image" content="https://sshah.in/SAS.PNG">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -122,6 +122,21 @@
       text-decoration: underline;
     }
 
+    .resume-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.55rem 1.2rem;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .resume-btn:hover { background: var(--primary-dark); }
+
     /* Summary Bar */
     .summary-bar {
       background-color: #f8fafc;
@@ -156,7 +171,6 @@
       flex-direction: column;
     }
 
-    /* More space before Title, Less after */
     h2 {
       font-size: 0.85rem;
       font-weight: 700;
@@ -242,6 +256,15 @@
       line-height: 1.55;
     }
 
+    .skill-group { margin-bottom: 1rem; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+    }
+
     .skills-grid {
       display: flex;
       flex-wrap: wrap;
@@ -300,7 +323,7 @@
     @media print {
       body { background: white; padding: 0; }
       .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
-      .profile-photo { display: none; }
+      .profile-photo, .resume-btn { display: none; }
     }
   </style>
 </head>
@@ -310,18 +333,19 @@
       <img src="SAS.PNG" alt="Shubham Anilkumar Shah" class="profile-photo" onerror="this.style.display='none'">
       <div class="header-content">
         <h1>Shubham Anilkumar Shah</h1>
-        <div class="role">Hardware, Systems &amp; Network Infrastructure</div>
+        <div class="role">IT Support | Managed Services | Systems &amp; Infrastructure</div>
         <div class="header-links">
           <span>📍 Vadodara, India (Open to Relocation)</span>
           <a href="tel:+919429195720">📞 +91 9429195720</a>
           <a href="mailto:shubham@sshah.in">✉️ shubham@sshah.in</a>
-          <a href="https://linkedin.com/in/shubhamanilkumarshah" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+          <a href="https://www.linkedin.com/in/shubhamanilkumarshah" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
         </div>
+        <a class="resume-btn" href="Shubham_Shah_Resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume (PDF)</a>
       </div>
     </header>
 
     <div class="summary-bar">
-      <strong>Professional Summary:</strong> Hardware and infrastructure professional with 2+ years of hands-on experience building, testing, deploying and troubleshooting enterprise servers, rack systems and industrial computers, supported by remote management (iDRAC, iLO, IPMI), structured incident handling and SLA-driven escalation. Postgraduate diploma (Distinction) in Applied Network Infrastructure &amp; System Administration, with hands-on work in Windows Server, Active Directory, DNS, DHCP, VMware and high-availability design. Also runs a self-hosted Linux (Ubuntu Server) environment using Docker, storage pooling, backups and secure remote access. <strong>Open to relocation; available to join immediately.</strong>
+      <strong>Professional Summary:</strong> IT Support Engineer in managed services, supporting US small-business clients on Eastern-time hours with Autotask, NinjaOne, Microsoft 365 and related tools. Builds on 2+ years of hands-on hardware and infrastructure work: building, testing, deploying and troubleshooting enterprise servers, rack systems and industrial PCs in a quality-driven, SLA-conscious environment. Holds a Distinction-grade Ontario College Graduate Certificate (Postgraduate Diploma equivalent) in Applied Network Infrastructure &amp; System Administration, with working knowledge of Windows Server, Active Directory, DNS, DHCP, VMware and Linux. Also runs a self-hosted Linux and Docker environment. <strong>Open to relocation.</strong>
     </div>
 
     <div class="main-grid">
@@ -331,117 +355,196 @@
           <h2>Professional Experience</h2>
           <div class="item">
             <div class="item-header">
+              <div class="item-title">IT Support Engineer</div>
+              <div class="item-date">Dec 2026 — Present</div>
+            </div>
+            <div class="item-sub">RMV India Pvt. Ltd. • Vadodara, India · Managed IT services (MSP) support for US-based small business clients, Eastern-time hours</div>
+            <ul class="item-desc">
+              <li>Handle first-line tickets in Autotask: triage, prioritize, resolve within SLA, and escalate to senior engineers with clear notes.</li>
+              <li>Monitor and remotely support endpoints with NinjaOne (RMM): alerts, patching and routine maintenance.</li>
+              <li>Support Microsoft 365 for client users: accounts, licences, mailboxes, email access and Teams/OneDrive issues. Manage licensing through Pax8.</li>
+              <li>Work on email and endpoint security with Proofpoint, AppRiver and Huntress: review alerts and incidents and report them to the team.</li>
+              <li>Support Datto SaaS Protection backups for Microsoft 365 and handle restore requests.</li>
+              <li>Keep client documentation current in IT Glue and manage shared credentials in 1Password.</li>
+              <li>Support client networks on UniFi OS: Wi-Fi, switches and basic connectivity troubleshooting.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-header">
               <div class="item-title">Computer Technician</div>
               <div class="item-date">Feb 2024 — Mar 2026</div>
             </div>
-            <div class="item-sub"><a href="https://www.captecamericas.com/" target="_blank" rel="noopener noreferrer">Captec Americas Inc. • Cambridge, Canada (contract via Advotek Staffing Feb 2024; full-time from Jul 2024)</a></div>
+            <div class="item-sub">
+              <a href="https://www.captecamericas.com/" target="_blank" rel="noopener noreferrer">Captec Americas Inc. • Cambridge, Canada</a> · Contract via Advotek Staffing (Feb 2024); full-time from Jul 2024
+            </div>
             <ul class="item-desc">
-              <li>Assembled and tested industrial computers (IPC), servers and rack systems to Captec and customer specifications, following detailed work instructions and quality standards.</li>
-              <li>Configured, installed and tested IPC systems to customer requirements, including BIOS configuration, optimization and troubleshooting.</li>
-              <li>Troubleshot hardware, operating system and basic network faults using structured methods and test equipment (digital volt meters, power supply testers, PoE testers).</li>
+              <li>Assembled, configured and tested industrial PCs (IPC), servers and rack systems to customer specifications, following detailed work instructions and quality standards.</li>
+              <li>Installed and validated physical infrastructure, including rack &amp; stack, cabling and server hardware, per deployment procedures.</li>
+              <li>Diagnosed hardware, OS and basic network faults using structured methods and test equipment (volt meters, power supply testers, PoE testers).</li>
+              <li>Performed BIOS configuration, optimization and troubleshooting to meet customer requirements.</li>
               <li>Used iDRAC, iLO and IPMI for remote hardware diagnostics, health monitoring and recovery tasks.</li>
-              <li>Built and modified cable assemblies using crimping tools, and performed high-standard soldering for system and sub-assembly work.</li>
-              <li>Ran functional and performance tests on completed systems and documented results accurately; followed ESD, safety and 7S practices.</li>
-              <li>Investigated issues, documented findings, escalated when required and met SLA commitments; coordinated with engineering teams, project teams and vendors.</li>
+              <li>Built cable assemblies (crimping) and performed high-standard soldering for system and sub-assembly work.</li>
+              <li>Ran functional and performance tests, documented results accurately, and followed ESD, safety and 7S practices.</li>
+              <li>Investigated incidents, escalated when required and met SLA commitments; coordinated with engineering teams, project teams and vendors.</li>
             </ul>
           </div>
+
           <div class="item">
             <div class="item-header">
-              <div class="item-title">Sales Specialist, Millwork (promoted from Temporary Sales Associate)</div>
+              <div class="item-title">Sales Specialist, Millwork</div>
               <div class="item-date">Oct 2021 — Aug 2024</div>
             </div>
-            <div class="item-sub"><a href="https://www.rona.ca/" target="_blank" rel="noopener noreferrer">RONA+ • Waterloo, Canada (full-time Mar 2023 – Feb 2024; part-time until Aug 2024)</a></div>
+            <div class="item-sub">
+              <a href="https://www.rona.ca/" target="_blank" rel="noopener noreferrer">RONA+ • Waterloo, Canada</a> · Promoted from Temporary Sales Associate
+            </div>
             <ul class="item-desc">
-              <li>Promoted to full-time Sales Specialist in March 2023; advised customers and store associates on products and project requirements.</li>
-              <li>Managed orders from entry to completion using internal systems, coordinating special orders with vendors and resolving delays quickly.</li>
+              <li>Promoted in March 2023 to full-time Sales Specialist; advised customers and associates on products and project requirements.</li>
+              <li>Managed orders end to end using internal systems, coordinating special orders with vendors and resolving delays quickly.</li>
             </ul>
           </div>
+
           <div class="item">
             <div class="item-header">
-              <div class="item-title">IT Intern</div>
-              <div class="item-date">Dec 2019 — May 2020</div>
+              <div class="item-title">Intern</div>
+              <div class="item-date">Jan 2020 — Jun 2020</div>
             </div>
-            <div class="item-sub"><a href="https://www.iihtcomputereducation.com/" target="_blank" rel="noopener noreferrer">Indian Institute of Hardware Technology (IIHT) • Vadodara, India</a></div>
+            <div class="item-sub">
+              <a href="https://www.iihtcomputereducation.com/" target="_blank" rel="noopener noreferrer">Indian Institute of Hardware Technology (IIHT) • Vadodara, India</a>
+            </div>
             <ul class="item-desc">
-              <li>Supported Windows and Linux systems, basic networking and user support; assisted with infrastructure troubleshooting.</li>
+              <li>Full-time internship in network and system administration: CCNA training, support for Windows and Linux systems and basic networking, and deploying physical infrastructure for server and computer labs.</li>
             </ul>
           </div>
         </section>
 
         <section>
-          <h2>Projects</h2>
+          <h2>Key Projects</h2>
           <div class="item">
             <div class="item-header">
               <div class="item-title">Self-Hosted Home Server (sshah.in)</div>
               <div class="item-date">Personal project</div>
             </div>
-            <div class="item-sub">Ubuntu Server 24.04 LTS • repurposed Dell Inspiron 15 • headless SSH</div>
+            <div class="item-sub">Ubuntu Server 24.04 LTS on a repurposed Dell Inspiron 15, administered headless over SSH</div>
             <ul class="item-desc">
               <li>Run Docker-based Nextcloud and Immich for file and photo storage, replacing paid subscriptions.</li>
-              <li>Built a MergerFS storage pool across internal and external USB drives (persistent via /etc/fstab) and automated rclone backups from Google Drive to Nextcloud.</li>
-              <li>Deployed a CUPS/SANE network print and scan server (IPP/mDNS) for Windows clients.</li>
-              <li>Host this website on GitHub with Cloudflare Tunnel for secure access, plus a Brevo SMTP relay for email.</li>
-              <li>Diagnosed and fixed systemd socket and mount persistence issues after reboots.</li>
+              <li>Configured a CUPS and SANE network print and scan server for Windows clients, and a MergerFS storage pool across internal and external drives.</li>
+              <li>Set up rclone backups from Google Drive to Nextcloud, secure remote access with Cloudflare Tunnel, and a Brevo SMTP relay for email.</li>
+              <li>Host this website on GitHub with Cloudflare; diagnosed and fixed systemd socket and mount persistence issues after reboots.</li>
             </ul>
           </div>
+
           <div class="item">
             <div class="item-header">
               <div class="item-title">High-Availability Infrastructure Lab (Capstone)</div>
               <div class="item-date">Sep 2022 — Dec 2022</div>
             </div>
-            <div class="item-sub"><a href="https://www.conestogac.on.ca/" target="_blank" rel="noopener noreferrer">Conestoga College • Kitchener, Canada</a></div>
-            <ul class="item-desc">
-              <li>Designed and implemented a high-availability lab using VMware, Windows Server, Active Directory, DNS and SQL Server clustering; configured redundancy and validated failover scenarios.</li>
-            </ul>
-          </div>
-          <div class="item">
-            <div class="item-header">
-              <div class="item-title">Business Operations Platform (Low-Code, Teable AI)</div>
-              <div class="item-date">Mar 2026 — Present</div>
+            <div class="item-sub">
+              <a href="https://www.conestogac.on.ca/" target="_blank" rel="noopener noreferrer">Conestoga College • Kitchener, Canada</a>
             </div>
-            <div class="item-sub"><a href="https://www.saffronenterprise.in/" target="_blank" rel="noopener noreferrer">Saffron Enterprise • Kolkata, India</a></div>
             <ul class="item-desc">
-              <li>Designed a low-code platform digitizing CRM, sales and purchase orders, inventory, ledger, labour scheduling and transport management, with dashboards and reporting views.</li>
+              <li>Designed and implemented a high-availability lab using VMware, Windows Server, Active Directory, DNS and SQL Server clustering; validated failover and redundancy.</li>
             </ul>
           </div>
+
           <div class="item">
             <div class="item-header">
-              <div class="item-title">Point of Sales for Enterprise (POSE)</div>
+              <div class="item-title">Business Operations Platform | Teable AI</div>
+              <div class="item-date">Mar 2026 — Dec 2026</div>
+            </div>
+            <div class="item-sub">
+              <a href="https://www.saffronenterprise.in/" target="_blank" rel="noopener noreferrer">Saffron Enterprise • Kolkata, India</a>
+            </div>
+            <ul class="item-desc">
+              <li>Designed a low-code platform digitizing CRM, sales and purchase orders, inventory, ledger, scheduling and transport workflows, with dashboards and reporting.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-header">
+              <div class="item-title">Point Of Sales for Enterprise (POSE)</div>
               <div class="item-date">Jun 2019 — Nov 2019</div>
             </div>
-            <div class="item-sub"><a href="https://www.instagram.com/vardhmanethnicstudio?igsh=MWI5a3lkZTBmMXF0Nw==&utm_source=qr" target="_blank" rel="noopener noreferrer">Vardhman Ethnic Studio • Vadodara, India</a></div>
+            <div class="item-sub">
+              <a href="https://www.instagram.com/vardhmanethnicstudio?igsh=MWI5a3lkZTBmMXF0Nw==&utm_source=qr" target="_blank" rel="noopener noreferrer">Vardhman Ethnic Studio • Vadodara, India</a>
+            </div>
             <ul class="item-desc">
-              <li>Developed a web-based system for inventory, billing and order processing.</li>
+              <li>Developed a web-based business management system for inventory, billing and order processing.</li>
             </ul>
           </div>
         </section>
       </div>
 
-      <!-- Right Column: Skills, Education, Exposure -->
+      <!-- Right Column: Skills, Education -->
       <div class="col">
         <section>
           <h2>Core Skills</h2>
-          <div class="skills-grid">
-            <span class="skill-tag">Hardware Troubleshooting</span>
-            <span class="skill-tag">Server &amp; Rack Assembly</span>
-            <span class="skill-tag">Rack &amp; Stack / Cabling</span>
-            <span class="skill-tag">BIOS Configuration</span>
-            <span class="skill-tag">Soldering &amp; ESD Safety</span>
-            <span class="skill-tag">Remote Mgmt (iDRAC, iLO, IPMI)</span>
-            <span class="skill-tag">Windows Server &amp; AD</span>
-            <span class="skill-tag">DNS, DHCP &amp; TCP/IP</span>
-            <span class="skill-tag">Linux (Ubuntu Server)</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">VMware &amp; High Availability</span>
-            <span class="skill-tag">SQL Server Clustering</span>
-            <span class="skill-tag">Storage &amp; Backup (MergerFS, rclone)</span>
-            <span class="skill-tag">Nextcloud &amp; Immich</span>
-            <span class="skill-tag">CUPS / SANE Print &amp; Scan</span>
-            <span class="skill-tag">Cloudflare Tunnel</span>
-            <span class="skill-tag">Incident &amp; SLA Management</span>
-            <span class="skill-tag">ITIL &amp; Ticketing</span>
-            <span class="skill-tag">Technical Documentation</span>
-            <span class="skill-tag">AWS &amp; Azure (foundational)</span>
+          <div class="skill-group">
+            <div class="skill-label">Managed Services &amp; Support Tools</div>
+            <div class="skills-grid">
+              <span class="skill-tag">Autotask (PSA)</span>
+              <span class="skill-tag">NinjaOne (RMM)</span>
+              <span class="skill-tag">Microsoft 365</span>
+              <span class="skill-tag">Pax8</span>
+              <span class="skill-tag">Datto SaaS Protection</span>
+              <span class="skill-tag">IT Glue</span>
+              <span class="skill-tag">1Password</span>
+              <span class="skill-tag">UniFi OS</span>
+              <span class="skill-tag">Proofpoint</span>
+              <span class="skill-tag">AppRiver</span>
+              <span class="skill-tag">Huntress</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Hardware &amp; Data Center</div>
+            <div class="skills-grid">
+              <span class="skill-tag">Server &amp; IPC Assembly</span>
+              <span class="skill-tag">Rack &amp; Stack</span>
+              <span class="skill-tag">Structured Cabling</span>
+              <span class="skill-tag">Hardware Diagnostics</span>
+              <span class="skill-tag">BIOS Configuration</span>
+              <span class="skill-tag">ESD Safety</span>
+              <span class="skill-tag">Soldering &amp; Crimping</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Remote Management &amp; Monitoring</div>
+            <div class="skills-grid">
+              <span class="skill-tag">iDRAC</span>
+              <span class="skill-tag">iLO</span>
+              <span class="skill-tag">IPMI</span>
+              <span class="skill-tag">Hardware Health Monitoring</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Systems &amp; Services</div>
+            <div class="skills-grid">
+              <span class="skill-tag">Windows Server</span>
+              <span class="skill-tag">Active Directory</span>
+              <span class="skill-tag">DNS &amp; DHCP</span>
+              <span class="skill-tag">Linux (Ubuntu Server)</span>
+              <span class="skill-tag">VMware &amp; High Availability</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">AWS &amp; Azure (Foundational)</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Networking</div>
+            <div class="skills-grid">
+              <span class="skill-tag">TCP/IP</span>
+              <span class="skill-tag">LAN/WAN Fundamentals</span>
+              <span class="skill-tag">CCNA-level Knowledge</span>
+              <span class="skill-tag">Cloudflare Tunnel</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-label">Service Management</div>
+            <div class="skills-grid">
+              <span class="skill-tag">Incident Management</span>
+              <span class="skill-tag">SLA &amp; Ticketing</span>
+              <span class="skill-tag">ITIL Processes</span>
+              <span class="skill-tag">Technical Documentation</span>
+            </div>
           </div>
         </section>
 
@@ -449,12 +552,13 @@
           <h2>Education</h2>
           <div class="item">
             <div class="item-header">
-              <div class="item-title">Postgraduate Diploma, Applied Network Infrastructure &amp; System Administration</div>
+              <div class="item-title">Ontario College Graduate Certificate (Postgraduate Diploma equivalent), Applied Network Infrastructure &amp; System Administration</div>
               <div class="item-date">2021 — 2022</div>
             </div>
             <div class="item-sub">
               <a href="https://www.conestogac.on.ca/" target="_blank" rel="noopener noreferrer">Conestoga College • Kitchener, Canada (Distinction)</a>
             </div>
+            <p class="item-desc">Four-semester accelerated program in infrastructure planning, deployment and management. Hands-on, lab-based coursework in Windows Server (Active Directory, Group Policy, DNS, DHCP), Linux Server, routers and switches, network planning, VMware virtualization and high-availability environments.</p>
           </div>
 
           <div class="item">
@@ -463,19 +567,10 @@
               <div class="item-date">2017 — 2020</div>
             </div>
             <div class="item-sub">
-              <a href="https://msubaroda.ac.in/" target="_blank" rel="noopener noreferrer">The Maharaja Sayajirao University of Baroda • Vadodara, India</a>
+              <a href="https://msubaroda.ac.in/" target="_blank" rel="noopener noreferrer">The MSU Baroda • Vadodara, India</a>
             </div>
+            <p class="item-desc">Three-year BCA, Faculty of Science. Coursework in Java and Advanced Java, object-oriented programming, data structures and algorithms, DBMS and SQL, operating systems, shell programming, computer networks, web technology and web application development, XML, software engineering and AI. Mini project in Semester V and a full-time Semester VI internship in network and system administration at IIHT.</p>
           </div>
-        </section>
-
-        <section>
-          <h2>Training &amp; Exposure</h2>
-          <ul class="item-desc">
-            <li>CCNA training (internship-based, MSU Baroda, 2019–20)</li>
-            <li>ITIL-based incident, change and escalation processes</li>
-            <li>Hardware health monitoring and remote management tooling</li>
-            <li>Foundational knowledge of AWS and Microsoft Azure</li>
-          </ul>
         </section>
       </div>
     </div>
