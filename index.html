@@ -23,17 +23,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #f4f3f0;
       --card-bg: #ffffff;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --text-body: #334155;
-      --primary: #0284c7;
-      --primary-dark: #0369a1;
-      --border: #e2e8f0;
-      --tag-bg: #f0f9ff;
-      --tag-border: #bae6fd;
-      --tag-text: #0369a1;
+      --text-main: #16181d;
+      --text-muted: #6b7078;
+      --text-body: #3a3f48;
+      --primary: #b45309;
+      --primary-dark: #92400e;
+      --border: #e7e5e0;
+      --ink: #16181d;
+      --amber: #f5a623;
+      --teal: #2dd4bf;
+      --coral: #f47280;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -63,6 +64,36 @@
       gap: 2rem;
     }
 
+    /* Cover banner behind the profile photo */
+    .cover {
+      position: relative;
+      height: 190px;
+      margin: -3rem -3.25rem calc(-2rem - 70px);
+      border-radius: 16px 16px 0 0;
+      background: var(--ink);
+      display: grid;
+      grid-template-columns: 1fr 230px 1fr;
+      align-items: center;
+      padding: 0 2.5rem 20px;
+    }
+    .cover-col { display: flex; flex-direction: column; gap: 12px; }
+    .cover-col.right { align-items: flex-end; }
+    .cover-row { display: flex; gap: 8px; flex-wrap: nowrap; }
+    .cover-col.right .cover-row { justify-content: flex-end; }
+    .cover-row.amber { --c: var(--amber); }
+    .cover-row.teal { --c: var(--teal); }
+    .cover-row.coral { --c: var(--coral); }
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #f3f4f6;
+      padding: 0.36rem 0.8rem;
+      border: 1.5px solid var(--c);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      white-space: nowrap;
+    }
+
     /* Centered Header */
     header {
       display: flex;
@@ -79,8 +110,9 @@
       height: 120px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid #e0f2fe;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      border: 4px solid #fff;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18);
+      position: relative;
     }
 
     .header-content h1 {
@@ -271,17 +303,24 @@
       gap: 0.5rem;
     }
 
+    .skill-group { --c: var(--amber); }
+    .skill-group:nth-of-type(2), .skill-group:nth-of-type(3) { --c: var(--coral); }
+    .skill-group:nth-of-type(4), .skill-group:nth-of-type(5) { --c: var(--teal); }
     .skill-tag {
-      background-color: var(--tag-bg);
-      border: 1px solid var(--tag-border);
-      color: var(--tag-text);
+      background-color: #faf9f7;
+      border: 1px solid var(--c);
+      color: var(--text-main);
       font-weight: 500;
       font-size: 0.85rem;
       padding: 0.35rem 0.75rem;
-      border-radius: 6px;
+      border-radius: 999px;
     }
 
     /* Tablet & Responsive Breakpoints */
+    @media (max-width: 1000px) {
+      .pill.opt { display: none; }
+    }
+
     @media (max-width: 900px) {
       body {
         padding: 1.25rem 0.75rem;
@@ -290,6 +329,7 @@
         padding: 2rem 1.5rem;
         gap: 1.75rem;
       }
+      .cover { margin: -2rem -1.5rem calc(-1.75rem - 70px); height: 170px; grid-template-columns: 1fr 160px 1fr; padding: 0 1.5rem 20px; }
       .main-grid {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -299,6 +339,14 @@
     @media (max-width: 600px) {
       .container {
         padding: 1.5rem 1.1rem;
+      }
+      .cover { margin: -1.5rem -1.1rem calc(-1.75rem - 55px); height: 120px; display: block; }
+      .cover-col { display: none; }
+      .cover::after {
+        content: "";
+        position: absolute;
+        left: 1.25rem; right: 1.25rem; top: 34px; height: 6px; border-radius: 3px;
+        background: linear-gradient(90deg, var(--amber) 0 33.3%, var(--teal) 33.3% 66.6%, var(--coral) 66.6%);
       }
       .profile-photo {
         width: 95px;
@@ -323,12 +371,25 @@
     @media print {
       body { background: white; padding: 0; }
       .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
-      .profile-photo, .resume-btn { display: none; }
+      .profile-photo, .resume-btn, .cover { display: none; }
     }
   </style>
 </head>
 <body>
   <div class="container">
+    <div class="cover" aria-hidden="true">
+      <div class="cover-col left">
+        <div class="cover-row amber"><span class="pill">Autotask</span><span class="pill">NinjaOne</span><span class="pill opt">Microsoft 365</span></div>
+        <div class="cover-row teal"><span class="pill">Windows Server</span><span class="pill opt">Active Directory</span></div>
+        <div class="cover-row coral"><span class="pill">Servers &amp; Rack Systems</span><span class="pill opt">IPC</span></div>
+      </div>
+      <div></div>
+      <div class="cover-col right">
+        <div class="cover-row amber"><span class="pill">Pax8</span><span class="pill opt">Datto</span><span class="pill opt">IT Glue</span></div>
+        <div class="cover-row teal"><span class="pill">VMware</span><span class="pill opt">DNS · DHCP</span></div>
+        <div class="cover-row coral"><span class="pill">iDRAC · iLO · IPMI</span></div>
+      </div>
+    </div>
     <header>
       <img src="SAS.PNG" alt="Shubham Anilkumar Shah" class="profile-photo" onerror="this.style.display='none'">
       <div class="header-content">
@@ -345,7 +406,7 @@
     </header>
 
     <div class="summary-bar">
-      <strong>Professional Summary:</strong> IT Support Engineer in managed services, supporting US small-business clients on Eastern-time hours with Autotask, NinjaOne, Microsoft 365 and related tools. Builds on 2+ years of hands-on hardware and infrastructure work: building, testing, deploying and troubleshooting enterprise servers, rack systems and industrial PCs in a quality-driven, SLA-conscious environment. Holds a Distinction-grade Ontario College Graduate Certificate (Postgraduate Diploma equivalent) in Applied Network Infrastructure &amp; System Administration, with working knowledge of Windows Server, Active Directory, DNS, DHCP, VMware and Linux. Also runs a self-hosted Linux and Docker environment. <strong>Open to relocation.</strong>
+      <strong>Professional Summary:</strong> IT Support Engineer in managed services, supporting US small-business clients on Eastern-time hours with Autotask, NinjaOne, Microsoft 365 and related tools. Builds on 2+ years of hands-on hardware and infrastructure work: building, testing, deploying and troubleshooting enterprise servers, rack systems and industrial PCs in a quality-driven, SLA-conscious environment. Holds a Distinction-grade Ontario College Graduate Certificate (Postgraduate Diploma equivalent) in Applied Network Infrastructure &amp; System Administration, with working knowledge of Windows Server, Active Directory, DNS, DHCP, VMware and Linux. Also runs a self-hosted Linux and Docker environment.
     </div>
 
     <div class="main-grid">
